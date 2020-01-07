@@ -1,0 +1,33 @@
+For historic and cultural reasons, the files that comprise px68k are encoded in Japanese as EUC-JP, rather than Shift_JIS or the more modern UTF-8.
+
+Editing these without any special consideration will cause the encoding to be colost and the Japanese characters to become mangled.
+
+this:
+```
+/* -------------------------------------------------------------------------- *
+ *  PROP.C - 各種設定用プロパティシートと設定値管理                           *
+ * -------------------------------------------------------------------------- */
+```
+
+becomes this:
+```
+/* -------------------------------------------------------------------------- *
+ *  PROP.C - ³Æ¼ïÀßÄêÍÑ¥×¥í¥Ñ¥Æ¥£¥·¡¼¥È¤ÈÀßÄêÃÍ´ÉÍý                           *
+ * -------------------------------------------------------------------------- */
+```
+
+So you have a number of options:
+
+1. Use an editor that is clever enough to take care of the encoding: 
+  - BBEdit
+
+2. Set encoding on the file at an xattr level and use an editor that supports this
+  - xattr -w com.apple.TextEncoding "EUC-JP;2336" "/path/to/file.txt"
+  - xattr -w com.apple.TextEncoding "Shift_JIS;2561" "/path/to/file.txt"
+
+3. Augment an editor so that it has mechanism to cope
+  - Sublime Text and https://github.com/seanliang/ConvertToUTF8
+
+### Editors without any known workaround
+- Atom
+- VS Code
