@@ -38,5 +38,5 @@ So you have a number of options:
     - `nkf -w "/path/to/input.txt" > "/path/to/output.txt"`
 
 ### Editors without any known workaround
-- Atom
-- VS Code
+- Atom (see [bug report](https://github.com/atom/atom/issues/17006))
+- VS Code (see [bug report](https://github.com/microsoft/vscode/issues/46271))
