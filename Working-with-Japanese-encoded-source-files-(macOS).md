@@ -31,9 +31,11 @@ So you have a number of options:
 
 3. Augment an editor so that it has mechanism to cope:
     - Sublime Text + https://github.com/seanliang/ConvertToUTF8
-	- Then do "Reload with Encoding"
+    - Then do "Reload with Encoding"
 
-4. Mass convert the files if there is good reason to do so.
+4. Mass convert the files if there is good reason to do so:
+    - `iconv -f EUCJP -t UTF8 "/path/to/input.txt" > "/path/to/output.txt"`
+    - `nkf -w "/path/to/input.txt" > "/path/to/output.txt"`
 
 ### Editors without any known workaround
 - Atom
