@@ -24,6 +24,8 @@ So you have a number of options:
 2. Set encoding on the file at an xattr level and use an editor that supports this
     - xattr -w com.apple.TextEncoding "EUC-JP;2336" "/path/to/file.txt"
     - xattr -w com.apple.TextEncoding "Shift_JIS;2561" "/path/to/file.txt"
+    - TextMate
+    - Sublime Text
 
 3. Augment an editor so that it has mechanism to cope
     - Sublime Text + https://github.com/seanliang/ConvertToUTF8
