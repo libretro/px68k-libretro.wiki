@@ -33,6 +33,8 @@ So you have a number of options:
     - Sublime Text + https://github.com/seanliang/ConvertToUTF8
 	- Then do "Reload with Encoding"
 
+4. Mass convert the files if there is good reason to do so.
+
 ### Editors without any known workaround
 - Atom
 - VS Code
