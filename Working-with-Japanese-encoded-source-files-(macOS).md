@@ -1,4 +1,4 @@
-For historic and cultural reasons, the files that comprise px68k are encoded in Japanese as EUC-JP, rather than Shift_JIS or the more modern UTF-8.
+For historic and cultural reasons, the files that comprise px68k are encoded in Japanese as EUC-JP, rather than the more modern Shift_JIS or the current standard of UTF-8.
 
 Editing these without any special consideration will cause the encoding to be colost and the Japanese characters to become mangled.
 
