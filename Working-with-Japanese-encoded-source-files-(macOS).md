@@ -28,8 +28,9 @@ So we have a number of options:
    And use an editor that supports this approach:
     - TextMate
     - Sublime Text
+    - (most native editors?)
 
-3. Augment an editor so that it has mechanism to cope:
+3. Augment an editor so that it has a mechanism to cope:
     - Sublime Text + https://github.com/seanliang/ConvertToUTF8
     - Then do "Reload with Encoding"
 
@@ -40,3 +41,4 @@ So we have a number of options:
 ### Problematic Editors
 - Atom (see [bug report](https://github.com/atom/atom/issues/17006))
 - VS Code (see [bug report](https://github.com/microsoft/vscode/issues/46271))
+- (all Electron-based editors?)
