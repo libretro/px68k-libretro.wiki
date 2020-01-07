@@ -37,6 +37,6 @@ So we have a number of options:
     - `iconv -f EUCJP -t UTF8 "/path/to/input.txt" > "/path/to/output.txt"`
     - `nkf -w "/path/to/input.txt" > "/path/to/output.txt"`
 
-### Editors without any known workaround
+### Problematic Editors
 - Atom (see [bug report](https://github.com/atom/atom/issues/17006))
 - VS Code (see [bug report](https://github.com/microsoft/vscode/issues/46271))
