@@ -73,7 +73,7 @@ Name                     | Default Video Mode  | Optional Video Mode(s)  | Notes
 | Geograph Seal            | 31kHz  |   | Not MT-32 compatible. Requires a blank disk for saving.  |
 | Gradius                  | 31kHz  |   | Run in 10MHz or music is messed up. Can be run from a hard disk by simply copying all files to it and running Gradius.x  |
 | Gradius II               | 31kHz  |   | Although Gradius II has its real arcade mode hidden but documented, what's not documented is the arcade test mode. Enable it by holding down F4 while booting (at the same time as holding down the button to enable arcade mode).  |
-| Granada                  | 31kHz  | 15kHz  | 16MHz runs too fast. For MIDI support hold down the 登録 key while booting.  |
+| Granada                  | 31kHz  | 15kHz  | 16MHz runs too fast. For MIDI support hold down the HELP key while booting.  |
 | Gunship                  | 31kHz  |        |   |
 | Image Fight              | 31kHz  | 15kHz  |   |
 | Jack Nicklaus Golf       | 31kHz  |        |   |
